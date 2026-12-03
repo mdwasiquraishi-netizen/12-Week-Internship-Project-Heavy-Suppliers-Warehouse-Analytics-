@@ -258,6 +258,8 @@ Analyze warehouse capacity, branch performance, operational cost, and market dem
 - Branches differ in capacity, revenue, operational cost, and market demand.
 - Combining operational and commercial metrics provides better branch-level analysis.
 - Warehouse capacity can be compared with inventory and demand indicators for further investigation.
+  <img width="983" height="553" alt="Screenshot 2026-12-03 230535" src="https://github.com/user-attachments/assets/76f0df4a-9089-482a-a9d3-a28637c40298" />
+
 - ---------------
 # Week 09 – Invoice & Payment Analysis
 
