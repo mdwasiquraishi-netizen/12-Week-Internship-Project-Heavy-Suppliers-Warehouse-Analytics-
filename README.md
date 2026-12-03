@@ -198,6 +198,8 @@ Evaluate supplier performance based on reliability, lead time, purchase activity
 - Supplier performance can be evaluated using multiple operational indicators rather than purchase value alone.
 - Lead time and reliability are important dimensions for procurement analysis.
 - Regional supplier analysis helps understand the supplier network.
+  <img width="982" height="551" alt="Screenshot 2026-12-03 171309" src="https://github.com/user-attachments/assets/ab9af36b-dae2-4b30-a7bc-30af62b86f1b" />
+
 --------------------
 # Week 07 – Inventory Analysis
 
