@@ -282,7 +282,7 @@ Analyze invoices, payment activity, payment status, and customer receivables.
 - Invoice and payment analysis helps monitor cash-flow-related activity.
 - Due-date analysis provides visibility into outstanding payment timelines.
 - Duplicate invoice and payment IDs require validation before establishing direct relationships.
-  -----------------------
+- ----------------------
   # Week 10 – Stock Movement Analysis
 
 ## Objective
@@ -311,6 +311,75 @@ Analyze inventory movements across products, branches, movement types, and dates
 - Stock ledger data provides transaction-level visibility into inventory movements.
 - Inbound and outbound movements can be analyzed separately to understand stock flow.
 - Comparing ledger activity with inventory master data helps identify potential data-quality issues.
+
+  ------------------
+  # Week 11 – Advanced Analysis & KPI Development
+
+## Objective
+Combine the developed data model and analytical measures to create advanced business insights.
+
+## Work Completed
+- Developed reusable DAX measures.
+- Created time-based analysis using `DimDate`.
+- Implemented active and inactive date calculations.
+- Added Top-N analysis.
+- Created drill-through analysis for key business entities.
+- Added interactive slicers and dashboard navigation.
+- Applied conditional formatting and dynamic reporting techniques.
+
+## Tools Used
+- Power BI
+- DAX
+- Power Query
+
+## Outputs
+- Advanced KPI measures
+- Drill-through pages
+- Interactive filters
+- Dynamic analytical visuals
+
+## Key Insights
+- Combining multiple business dimensions provides a more complete view of operations.
+- DAX-based date analysis enables flexible reporting across different business dates.
+- Drill-through functionality allows users to move from summary KPIs to detailed records.
+
+----------------------
+# Week 12 – Final Dashboard & Internship Project
+
+## Objective
+Integrate the complete 12-week analysis into a professional, interactive Power BI solution.
+
+## Work Completed
+- Consolidated the complete Power BI data model.
+- Finalized relationships and DAX measures.
+- Created executive-level KPI reporting.
+- Added interactive slicers and navigation.
+- Implemented drill-through and detailed analysis.
+- Reviewed data quality and model performance.
+- Prepared final dashboard screenshots and project documentation.
+
+## Tools Used
+- Power BI
+- Power Query
+- DAX
+- Excel
+- GitHub
+
+## Outputs
+- Final Power BI dashboard
+- Complete data model
+- DAX measures
+- Dashboard screenshots
+- Project documentation
+- GitHub portfolio repository
+
+## Key Insights
+- The integrated model provides a unified view of sales, purchasing, suppliers, inventory, warehouses, invoices, payments, and stock movements.
+- Interactive reporting enables users to analyze performance by time, branch, customer, supplier, and product.
+- Data validation remains important when using operational datasets for business decisions.
+
+## Conclusion
+This 12-week project demonstrates practical experience in data cleaning, data modeling, DAX, Power BI visualization, KPI development, and business-oriented analytics.
   
 
 
