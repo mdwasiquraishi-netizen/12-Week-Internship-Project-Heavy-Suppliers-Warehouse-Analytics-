@@ -167,6 +167,8 @@ Analyze purchasing activity, purchase costs, delivery performance, and order sta
 - Purchase analysis helps monitor procurement volume and supplier activity.
 - Expected versus received dates can be used to evaluate delivery performance.
 - Supplier and branch-level analysis supports procurement monitoring.
+  <img width="982" height="551" alt="Screenshot 2026-12-03 171309" src="https://github.com/user-attachments/assets/f7d0e267-9ba8-409b-b70c-57266ce1079f" />
+
 --------------------------------
 # Week 06 – Supplier Analysis
 
