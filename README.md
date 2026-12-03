@@ -224,6 +224,93 @@ Analyze inventory levels and identify products requiring stock monitoring.
 - Inventory levels should be evaluated against reorder, safety, and maximum-stock thresholds.
 - Product-level analysis helps identify items requiring further investigation.
 - Current stock values should be validated against stock movement records before making operational decisions.
+- --------------
+# Week 08 – Warehouse & Branch Analysis
+
+## Objective
+Analyze warehouse capacity, branch performance, operational cost, and market demand.
+
+## Work Completed
+- Analyzed branches and warehouse characteristics.
+- Converted warehouse capacity into numeric values.
+- Compared warehouse capacity and operational costs.
+- Analyzed branch revenue and employee information.
+- Evaluated market demand indicators.
+- Examined service-center availability.
+
+## Tools Used
+- Power BI
+- DAX
+- Power Query
+
+## Outputs
+- Warehouse analysis dashboard
+- Branch performance visuals
+- Capacity analysis
+- Operational KPI analysis
+
+## Key Insights
+- Branches differ in capacity, revenue, operational cost, and market demand.
+- Combining operational and commercial metrics provides better branch-level analysis.
+- Warehouse capacity can be compared with inventory and demand indicators for further investigation.
+- ---------------
+# Week 09 – Invoice & Payment Analysis
+
+## Objective
+Analyze invoices, payment activity, payment status, and customer receivables.
+
+## Work Completed
+- Analyzed invoice transactions.
+- Examined invoice and due dates.
+- Calculated invoice and payment metrics.
+- Analyzed payment methods.
+- Compared invoice values with payment activity.
+- Identified duplicate IDs requiring validation.
+
+## Tools Used
+- Power BI
+- DAX
+- Power Query
+
+## Outputs
+- Invoice analysis dashboard
+- Payment analysis
+- Payment-method visuals
+- Receivables monitoring KPIs
+
+## Key Insights
+- Invoice and payment analysis helps monitor cash-flow-related activity.
+- Due-date analysis provides visibility into outstanding payment timelines.
+- Duplicate invoice and payment IDs require validation before establishing direct relationships.
+  -----------------------
+  # Week 10 – Stock Movement Analysis
+
+## Objective
+Analyze inventory movements across products, branches, movement types, and dates.
+
+## Work Completed
+- Analyzed stock ledger transactions.
+- Standardized stock movement types.
+- Created inbound and outbound movement logic.
+- Calculated net quantity movement.
+- Analyzed movements by product, branch, and date.
+- Compared stock movements with inventory records.
+
+## Tools Used
+- Power BI
+- DAX
+- Power Query
+
+## Outputs
+- Stock movement dashboard
+- Inbound/outbound analysis
+- Product movement analysis
+- Branch movement analysis
+
+## Key Insights
+- Stock ledger data provides transaction-level visibility into inventory movements.
+- Inbound and outbound movements can be analyzed separately to understand stock flow.
+- Comparing ledger activity with inventory master data helps identify potential data-quality issues.
   
 
 
