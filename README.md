@@ -289,6 +289,8 @@ Analyze invoices, payment activity, payment status, and customer receivables.
 - Invoice and payment analysis helps monitor cash-flow-related activity.
 - Due-date analysis provides visibility into outstanding payment timelines.
 - Duplicate invoice and payment IDs require validation before establishing direct relationships.
+  <img width="983" height="555" alt="Screenshot 2026-12-04 081717" src="https://github.com/user-attachments/assets/d89f385c-47ee-4ad8-9642-bd228aa6a286" />
+
 - ----------------------
   # Week 10 – Stock Movement Analysis
 
