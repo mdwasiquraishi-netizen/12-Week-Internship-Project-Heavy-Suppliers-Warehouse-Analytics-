@@ -320,6 +320,8 @@ Analyze inventory movements across products, branches, movement types, and dates
 - Stock ledger data provides transaction-level visibility into inventory movements.
 - Inbound and outbound movements can be analyzed separately to understand stock flow.
 - Comparing ledger activity with inventory master data helps identify potential data-quality issues.
+  <img width="982" height="549" alt="Screenshot 2026-12-06 003137" src="https://github.com/user-attachments/assets/bcd3e241-0028-4199-8853-d052227b932e" />
+
 
   ------------------
   # Week 11 – Advanced Analysis & KPI Development
