@@ -229,6 +229,8 @@ Analyze inventory levels and identify products requiring stock monitoring.
 - Inventory levels should be evaluated against reorder, safety, and maximum-stock thresholds.
 - Product-level analysis helps identify items requiring further investigation.
 - Current stock values should be validated against stock movement records before making operational decisions.
+  <img width="981" height="551" alt="Screenshot 2026-12-07 003103" src="https://github.com/user-attachments/assets/aeb9be59-76fd-4dbb-857c-76de37036f6e" />
+
 - --------------
 # Week 08 – Warehouse & Branch Analysis
 
