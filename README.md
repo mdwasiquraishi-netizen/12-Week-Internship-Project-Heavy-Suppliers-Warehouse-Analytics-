@@ -392,6 +392,16 @@ Integrate the complete 12-week analysis into a professional, interactive Power B
 - The integrated model provides a unified view of sales, purchasing, suppliers, inventory, warehouses, invoices, payments, and stock movements.
 - Interactive reporting enables users to analyze performance by time, branch, customer, supplier, and product.
 - Data validation remains important when using operational datasets for business decisions.
+## Final Dashboard Video
+
+
+https://github.com/user-attachments/assets/e0db657d-2990-476c-b433-dd132f841a5a
+
+
+
+
+
+
 
 ## Conclusion
 This 12-week project demonstrates practical experience in data cleaning, data modeling, DAX, Power BI visualization, KPI development, and business-oriented analytics.
