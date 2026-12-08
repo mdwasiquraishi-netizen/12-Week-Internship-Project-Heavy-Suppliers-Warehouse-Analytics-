@@ -351,6 +351,96 @@ Combine the developed data model and analytical measures to create advanced busi
 - Interactive filters
 - Dynamic analytical visuals
 
+## KPI Development
+1)Total Sales = SUM(FactSalesOrder[line_grand_total])
+2)Total Orders = DISTINCTCOUNT(FactSalesOrder[so_id])
+3)Total Payments = COUNTROWS(FactPayment)
+4)Total Movements = COUNTROWS(FactStockLedger)
+5)Total Invoices = DISTINCTCOUNT(FactInvoice[invoice_id])
+6)Total Inventory Record = COUNTROWS(FactInventory)
+7)Total Customers = DISTINCTCOUNT(FactSalesOrderLine[customer_id])
+8)Total Current Stock = SUM(FactInventory[current_stock])
+9)Total Payment Collected = SUM(FactPayment[payment_amount])
+10)Total Branches = DISTINCTCOUNT(DimBranch[branch_id])
+11)Total Branch Employees = SUM(DimBranch[total_employees])
+12)Total Branch Sales = SUM(FactSalesOrderLine[grand_total])
+13)Total Invoiced = SUM(FactInvoice[grand_total])
+14)Total Product = DISTINCTCOUNT(FactInventory[product_id])
+15)Total Purchase Orders = DISTINCTCOUNT(FactPurchaseOrder[po_id])
+16)Total Purchase Value = SUM(FactPurchaseOrderLine[line_grand_total])
+17)Total Quantity = SUM(FactSalesOrder[quantity])
+18)Total Stock In = CALCULATE(SUM(FactStockLedger[quantity]),FactStockLedger[movement_type] = "IN")
+19)Total Stock Out = CALCULATE(SUM(FactStockLedger[quantity]),FactStockLedger[movement_type] = "OUT")
+20)Total Warehouse Capacity = SUM(DimBranch[warehouse_capacity_sqft])
+21)Total Suppliers = DISTINCTCOUNT(DimSupplier[supplier_id])
+22)Stock In % = DIVIDE([Total Stock In],[Total Stock In] + [Total Stock Out],0)
+23)Stock Out % = DIVIDE([Total Stock Out],[Total Stock In] + [Total Stock Out],0)
+24)Average Lead Time = AVERAGE(DimSupplier[lead_time_days])
+25)Average Reliability = AVERAGE(DimSupplier[reliability_score])
+26)Avg Order Value = DIVIDE([Total Sales],[Total Orders],0)
+27)Avg PO Value = DIVIDE([Total Purchase Value],[Total Purchase Orders],0)
+28)Avg Supplier Lead Time = AVERAGE(DimSupplier[lead_time_days])
+29)Collection Rate % = DIVIDE([Total Collected],[Total Invoiced],0)
+30)Delayed Delivery % = DIVIDE([Delayed POs],[On-Time POs] + [Delayed POs],0)
+31)Delayed POs = CALCULATE(DISTINCTCOUNT(FactPurchaseOrder[po_id]),FactPurchaseOrder[Delivery Performance] = "Delayed")
+32)Estimated Gross Margin % = DIVIDE([Estimated Gross Profit],[Total Sales],0)
+33)Estimated Gross Profit = [Total Sales] - [Estimated Product Cost]
+34)Estimated Product Cost = SUMX(FactSalesOrder,FactSalesOrder[quantity] *RELATED(DimProduct[unit_cost]))
+35)Low Stock Items = COUNTROWS(FILTER(FactInventory,FactInventory[current_stock] > 0 &&
+        FactInventory[current_stock] <= FactInventory[reorder_level]
+    )
+)
+36)Net Stock Movement = [Total Stock In] - [Total Stock Out]
+37)On Time Delivery % = 
+DIVIDE(
+    [On Time Purchase Orders],
+    [Received Purchase Orders],
+    0
+)
+38)On Time Purchase Orders = 
+CALCULATE(
+    DISTINCTCOUNT(FactPurchaseOrder[po_id]),
+    FILTER(
+        FactPurchaseOrder,
+        NOT ISBLANK(FactPurchaseOrder[received_date])
+            && FactPurchaseOrder[received_date]
+                <= FactPurchaseOrder[expected_delivery_date]
+    )
+)
+
+39)Out of Stock Items = 
+COUNTROWS(
+    FILTER(
+        FactInventory,
+        FactInventory[current_stock] <= 0
+    )
+)
+
+40)Outstanding Balance = [Total Invoiced] - [Total Collected]
+41)Overstock Items = 
+COUNTROWS(
+    FILTER(
+        FactInventory,
+        FactInventory[current_stock] > FactInventory[max_stock]
+    )
+)
+
+42)Pending POs = 
+CALCULATE(
+    DISTINCTCOUNT(FactPurchaseOrder[po_id]),
+    FILTER(
+        FactPurchaseOrder,
+        ISBLANK(FactPurchaseOrder[received_date])
+            && FactPurchaseOrder[po_status] <> "Cancelled"
+    )
+)
+
+43)Received POs = 
+CALCULATE(
+    DISTINCTCOUNT(FactPurchaseOrder[po_id]),
+    FactPurchaseOrder[po_status] = "Received"
+)
+
 ## Key Insights
 - Combining multiple business dimensions provides a more complete view of operations.
 - DAX-based date analysis enables flexible reporting across different business dates.
