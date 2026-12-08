@@ -355,6 +355,8 @@ Combine the developed data model and analytical measures to create advanced busi
 - Combining multiple business dimensions provides a more complete view of operations.
 - DAX-based date analysis enables flexible reporting across different business dates.
 - Drill-through functionality allows users to move from summary KPIs to detailed records.
+  <img width="982" height="546" alt="Screenshot 2026-12-08 112622" src="https://github.com/user-attachments/assets/9766f5b2-f66a-45f1-9215-0ca689d0dd3c" />
+
 
 ----------------------
 # Week 12 – Final Dashboard & Internship Project
