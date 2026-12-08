@@ -353,8 +353,9 @@ Combine the developed data model and analytical measures to create advanced busi
 
 ## KPI Development
 1)Total Sales = SUM(FactSalesOrder[line_grand_total])
-----
+
 2)Total Orders = DISTINCTCOUNT(FactSalesOrder[so_id])
+
 3)Total Payments = COUNTROWS(FactPayment)
 4)Total Movements = COUNTROWS(FactStockLedger)
 5)Total Invoices = DISTINCTCOUNT(FactInvoice[invoice_id])
