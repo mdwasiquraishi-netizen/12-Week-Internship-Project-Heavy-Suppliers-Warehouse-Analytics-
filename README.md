@@ -524,6 +524,38 @@ Integrate the complete 12-week analysis into a professional, interactive Power B
 
 https://github.com/user-attachments/assets/e0db657d-2990-476c-b433-dd132f841a5a
 
+## Key Business Insights
+1. Sales Performance
+- Total sales reached approximately ₹32.42 billion (as displayed in the dashboard).
+- Engine products contribute the largest sales share at 33.18%.
+- Hydraulic products contribute 28.45%.
+- Chennai South Hub leads branch sales with ₹6.6 billion, followed by Kolkata East Depot at ₹6.1 billion.
+2. Purchase Order Performance
+- The dashboard tracks approximately 24,000 purchase orders.
+- Around 90.13% of purchase orders are received.
+- Approximately 9.88% are cancelled.
+- Monitoring cancelled orders can help identify procurement inefficiencies.
+3. Supplier Performance
+- Supplier analysis tracks purchase value, supplier reliability, and delivery performance.
+- Comparing supplier lead time with reliability scores can help identify dependable suppliers.
+- On-time delivery and delayed purchase orders are important indicators for supplier evaluation.
+4. Financial Performance
+- Gross profit: ₹12.46 billion.
+- Gross margin: 38%.
+- Collection rate: 80%.
+- Outstanding balance: ₹5.95 billion.
+The collection rate and outstanding balance highlight opportunities to improve payment collection and cash flow management.
+
+5. Inventory & Warehouse Management
+- Stock movement and inventory analysis help monitor warehouse operations.
+- Branch-wise warehouse capacity comparisons can support better resource allocation.
+- Inventory monitoring can help identify potential stock shortages and excess inventory.
+6. Advanced Business Analysis
+- Monthly sales versus purchase trends.
+- Branch-wise performance comparisons.
+- Supplier lead time versus reliability.
+- Brand-level sales and purchase comparisons.
+
 
 
 
